@@ -46,10 +46,11 @@ Edit an incantation in the editor, then animate a golem to launch its `tick` fun
 | [`AGENTS.md`](./AGENTS.md) | Working rules, invariants, and validation checklist for coding agents |
 | [`ARCHITECTURE.md`](./ARCHITECTURE.md) | How startup, the tick loop, state, actions, and script execution actually work |
 | [`CONTRIBUTING.md`](./CONTRIBUTING.md) | Setup, validation, and where to make common changes |
+| [`docs/script-api.md`](./docs/script-api.md) | Script runtime / `RS` API contract (entrypoint, API reference, action semantics, caveats) |
 | [`docs/README.md`](./docs/README.md) | Index of docs and code-as-contract locations |
 | [`issues/README.md`](./issues/README.md) | Known pitfalls and backlog writeups |
 
-The script-facing API is currently defined in code across [`src/Game/RS.ts`](./src/Game/RS.ts) (implementation), [`src/Game/proxy.ts`](./src/Game/proxy.ts) (entity binding), and [`src/Editor/Editor/api.d.ts`](./src/Editor/Editor/api.d.ts) (editor typings). A dedicated `docs/script-api.md` is tracked in [`issues/13-script-runtime-api-contract-doc-missing/README.md`](./issues/13-script-runtime-api-contract-doc-missing/README.md).
+The script-facing API reference is in [`docs/script-api.md`](./docs/script-api.md). Its source-of-truth implementation lives in [`src/Game/RS.ts`](./src/Game/RS.ts), [`src/Game/proxy.ts`](./src/Game/proxy.ts), and [`src/Editor/Editor/api.d.ts`](./src/Editor/Editor/api.d.ts).
 
 ## Deployment
 

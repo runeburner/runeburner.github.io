@@ -16,9 +16,9 @@ Run `npm ci`, then `npm run dev` and open http://localhost:5173/. See [`README.m
 
 - Prefer targeted fixes over broad refactors; preserve the public script API and action semantics unless the task explicitly changes them.
 - Do not break the tick pipeline or the action `maker`/`processor` contract in `src/Game/worker.ts` and `src/Game/actionHandlers/*`, and do not unify the mutable `game` singleton (`src/Game/game.ts`) into Redux.
-- Keep the script API in sync across `src/Game/RS.ts`, `src/Game/proxy.ts`, `src/Game/validation.ts`, and `src/Editor/Editor/api.d.ts`.
+- Keep the script API in sync across `src/Game/RS.ts`, `src/Game/proxy.ts`, `src/Game/validation.ts`, `src/Editor/Editor/api.d.ts`, and [`docs/script-api.md`](./docs/script-api.md).
 - Check [`issues/`](./issues/README.md) for a writeup of the system you are changing before making behavioral edits; several known pitfalls are documented there.
-- When contracts change (tick pipeline, action handlers, `game` state, map packing, `RS` API, or npm scripts), update `AGENTS.md` and `ARCHITECTURE.md` in the same change.
+- When contracts change (tick pipeline, action handlers, `game` state, map packing, `RS` API, or npm scripts), update `AGENTS.md`, `ARCHITECTURE.md`, and relevant docs (including `docs/script-api.md` for script changes) in the same change.
 
 ## Where to add things
 

@@ -46,6 +46,7 @@ Tests require Playwright's Chromium browser to be installed.
 - `launchGolem` (`src/Game/launch_golem.ts`) awaits `esbuildIsInit`, transpiles the incantation with `esbuild-wasm` (TS loader) via `src/Game/esbuild.ts`, creates a blob URL, dynamic-imports it, requires a `tick` function, wraps the `rs` API with `proxyRS(entity)` (`src/Game/proxy.ts`), and pushes an `EntityTicker` into `game.workers`.
 - User script entrypoint: `export const tick = (rs) => ...` returning an `Action` (usually via `rs.act.*`, e.g. `rs.act.IDLE()`).
 - The `RS` API spans runtime and editor typings: `src/Game/RS.ts` (implementation), `src/Game/proxy.ts` (entity-binding proxy), `src/Editor/Editor/api.d.ts` (Monaco/editor declarations). Keep all three in sync when changing the API.
+- Script contract reference: [docs/script-api.md](./docs/script-api.md) (must match the code above; update it with any script-facing change).
 - Worker removal, `objectURL` revocation, and realm transitions are lifecycle-sensitive; audit cleanup paths when touching spawn/load/complete code.
 
 ## Change guidelines

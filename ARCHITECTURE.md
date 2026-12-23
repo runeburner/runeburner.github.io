@@ -195,6 +195,7 @@ Incantation source (editor/Redux state)
 
 ### Contract locations (keep in sync)
 
+- Script API reference (doc): `docs/script-api.md`
 - Runtime API implementation: `src/Game/RS.ts`
 - Entity-binding proxy: `src/Game/proxy.ts` (`InternalAPI` binds entity as first arg; caches proxied members)
 - Editor-visible typings: `src/Editor/Editor/api.d.ts`
@@ -247,4 +248,4 @@ These are current constraints/known issues (not desired behavior):
 - [09 - Repo tooling and sanity gaps](./issues/09-repo-tooling-and-sanity-gaps/README.md)
 - [10 - Codebase documentation and maintainability](./issues/10-codebase-documentation-and-maintainability/README.md)
 
-Related docs follow-ups (separate scope): [11 - AGENTS guide](./issues/11-llm-agent-guide-missing-agents-md/README.md), [13 - script runtime/API contract doc](./issues/13-script-runtime-api-contract-doc-missing/README.md), [14 - contributor/LLM onboarding docs](./issues/14-contributor-and-llm-onboarding-docs-missing/README.md).
+Related docs: [11 - AGENTS guide](./issues/11-llm-agent-guide-missing-agents-md/README.md), [13 - script runtime/API contract doc](./issues/13-script-runtime-api-contract-doc-missing/README.md) (addressed by [`docs/script-api.md`](./docs/script-api.md)), [14 - contributor/LLM onboarding docs](./issues/14-contributor-and-llm-onboarding-docs-missing/README.md).
